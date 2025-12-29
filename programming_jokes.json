@@ -18,5 +18,25 @@
   {
     "id": 5,
     "joke": "There are 10 types of people in the world: those who understand binary, and those who don't."
+  },
+  {
+    "id": 6,
+    "joke": "Why did the variable break up with the constant? Because he changed too much."
+  },
+  {
+    "id": 7,
+    "joke": "Why don't bachelors like Git? Because they are afraid to commit."
+  },
+  {
+    "id": 8,
+    "joke": "What is a programmer's favorite hangout place? Foo Bar."
+  },
+  {
+    "id": 9,
+    "joke": "Why was the computer cold? It left its Windows open."
+  },
+  {
+    "id": 10,
+    "joke": "What do you call a computer that sings? A Dell."
   }
 ]
